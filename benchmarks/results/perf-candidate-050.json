@@ -1,0 +1,33 @@
+{
+  "id": 50,
+  "idText": "050",
+  "title": "SceneUtils.sortInstancedMesh direct copy",
+  "branch": "perf-sceneutils-sortinstancedmesh",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "attributeCopy",
+  "details": "180000 itemSize-16 attribute copies",
+  "baselineMs": 14.005,
+  "optimizedMs": 3.692,
+  "speedup": 3.794,
+  "winPercent": 73.64,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    11.843,
+    15.099,
+    12.281,
+    14.005,
+    14.718
+  ],
+  "optimizedSamplesMs": [
+    3.31,
+    3.692,
+    3.734,
+    3.157,
+    4.894
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:54.038Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 50 --output benchmarks/results/perf-candidate-050.json"
+}
