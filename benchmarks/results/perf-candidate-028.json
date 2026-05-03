@@ -1,0 +1,33 @@
+{
+  "id": 28,
+  "idText": "028",
+  "title": "BatchedMesh.getBoundingSphereAt direct arrays",
+  "branch": "perf-batchedmesh-boundingsphere",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "indexedSphere",
+  "details": "800000 indexed sphere reads",
+  "baselineMs": 3.33,
+  "optimizedMs": 2.586,
+  "speedup": 1.288,
+  "winPercent": 22.345,
+  "checksumDelta": null,
+  "baselineSamplesMs": [
+    3.33,
+    3.35,
+    3.396,
+    3.21,
+    3.321
+  ],
+  "optimizedSamplesMs": [
+    2.607,
+    2.583,
+    2.574,
+    2.586,
+    2.653
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:39.296Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 28 --output benchmarks/results/perf-candidate-028.json"
+}
