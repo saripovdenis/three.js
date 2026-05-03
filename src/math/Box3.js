@@ -670,6 +670,41 @@ class Box3 {
 		// transform of empty box is an empty box.
 		if ( this.isEmpty() ) return this;
 
+		const e = matrix.elements;
+		const min = this.min;
+		const max = this.max;
+
+		if ( e[ 3 ] === 0 && e[ 7 ] === 0 && e[ 11 ] === 0 && e[ 15 ] === 1 ) {
+
+			// Fast path for affine matrices, the common case for object transforms.
+			const minX = min.x, minY = min.y, minZ = min.z;
+			const maxX = max.x, maxY = max.y, maxZ = max.z;
+
+			let x0 = e[ 0 ] * minX, x1 = e[ 0 ] * maxX;
+			let y0 = e[ 4 ] * minY, y1 = e[ 4 ] * maxY;
+			let z0 = e[ 8 ] * minZ, z1 = e[ 8 ] * maxZ;
+
+			min.x = Math.min( x0, x1 ) + Math.min( y0, y1 ) + Math.min( z0, z1 ) + e[ 12 ];
+			max.x = Math.max( x0, x1 ) + Math.max( y0, y1 ) + Math.max( z0, z1 ) + e[ 12 ];
+
+			x0 = e[ 1 ] * minX; x1 = e[ 1 ] * maxX;
+			y0 = e[ 5 ] * minY; y1 = e[ 5 ] * maxY;
+			z0 = e[ 9 ] * minZ; z1 = e[ 9 ] * maxZ;
+
+			min.y = Math.min( x0, x1 ) + Math.min( y0, y1 ) + Math.min( z0, z1 ) + e[ 13 ];
+			max.y = Math.max( x0, x1 ) + Math.max( y0, y1 ) + Math.max( z0, z1 ) + e[ 13 ];
+
+			x0 = e[ 2 ] * minX; x1 = e[ 2 ] * maxX;
+			y0 = e[ 6 ] * minY; y1 = e[ 6 ] * maxY;
+			z0 = e[ 10 ] * minZ; z1 = e[ 10 ] * maxZ;
+
+			min.z = Math.min( x0, x1 ) + Math.min( y0, y1 ) + Math.min( z0, z1 ) + e[ 14 ];
+			max.z = Math.max( x0, x1 ) + Math.max( y0, y1 ) + Math.max( z0, z1 ) + e[ 14 ];
+
+			return this;
+
+		}
+
 		// NOTE: I am using a binary pattern to specify all 2^3 combinations below
 		_points[ 0 ].set( this.min.x, this.min.y, this.min.z ).applyMatrix4( matrix ); // 000
 		_points[ 1 ].set( this.min.x, this.min.y, this.max.z ).applyMatrix4( matrix ); // 001

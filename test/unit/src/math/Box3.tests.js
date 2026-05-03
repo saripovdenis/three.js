@@ -596,6 +596,21 @@ export default QUnit.module( 'Maths', () => {
 			assert.ok( compareBox( c.clone().applyMatrix4( m ), c.clone().translate( t1 ) ), 'Passed!' );
 			assert.ok( compareBox( d.clone().applyMatrix4( m ), d.clone().translate( t1 ) ), 'Passed!' );
 
+			const m2 = new Matrix4().set(
+				2, 3, 4, 5,
+				- 1, 6, - 2, 7,
+				0.5, - 3, 1, - 11,
+				0, 0, 0, 1
+			);
+
+			assert.ok(
+				compareBox(
+					b.clone().applyMatrix4( m2 ),
+					new Box3( new Vector3( 5, 4, - 14 ), new Vector3( 14, 13, - 9.5 ) )
+				),
+				'Applies an affine matrix.'
+			);
+
 		} );
 
 		QUnit.test( 'translate', ( assert ) => {
