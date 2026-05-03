@@ -1,0 +1,33 @@
+{
+  "id": 72,
+  "idText": "072",
+  "title": "Wireframe addon computeLineDistances direct arrays",
+  "branch": "perf-line-wireframe-distances",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "lineSegmentDistances",
+  "details": "900000 vec3 direct reads",
+  "baselineMs": 0.985,
+  "optimizedMs": 0.849,
+  "speedup": 1.16,
+  "winPercent": 13.808,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.985,
+    0.979,
+    0.981,
+    0.992,
+    1.051
+  ],
+  "optimizedSamplesMs": [
+    0.823,
+    0.849,
+    0.839,
+    0.864,
+    0.866
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:56.318Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 72 --output benchmarks/results/perf-candidate-072.json"
+}
