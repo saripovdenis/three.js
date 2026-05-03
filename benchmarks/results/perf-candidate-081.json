@@ -1,0 +1,33 @@
+{
+  "id": 81,
+  "idText": "081",
+  "title": "PLYExporter binary position/normal direct loop",
+  "branch": "perf-plyexporter-binary-vectors",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "exportVector",
+  "details": "400000 exporter 3D vector reads",
+  "baselineMs": 1.481,
+  "optimizedMs": 1.429,
+  "speedup": 1.037,
+  "winPercent": 3.55,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.479,
+    1.481,
+    1.478,
+    1.49,
+    1.486
+  ],
+  "optimizedSamplesMs": [
+    1.429,
+    1.452,
+    1.425,
+    1.421,
+    1.437
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:57.163Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 81 --output benchmarks/results/perf-candidate-081.json"
+}
