@@ -1,0 +1,33 @@
+{
+  "id": 94,
+  "idText": "094",
+  "title": "DRACOExporter color attribute direct arrays",
+  "branch": "perf-dracoexporter-colors",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "colorConvert",
+  "details": "350000 RGB conversion triples",
+  "baselineMs": 4.968,
+  "optimizedMs": 4.855,
+  "speedup": 1.023,
+  "winPercent": 2.277,
+  "checksumDelta": null,
+  "baselineSamplesMs": [
+    4.717,
+    4.746,
+    5.096,
+    5.17,
+    4.968
+  ],
+  "optimizedSamplesMs": [
+    4.964,
+    4.856,
+    4.855,
+    4.84,
+    4.832
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:59.273Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 94 --output benchmarks/results/perf-candidate-094.json"
+}
