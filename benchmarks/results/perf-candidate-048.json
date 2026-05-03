@@ -1,0 +1,33 @@
+{
+  "id": 48,
+  "idText": "048",
+  "title": "BufferGeometryUtils.toCreasedNormals direct normal writes",
+  "branch": "perf-bgu-creasednormals-write",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "directWrites",
+  "details": "700000 vec3 writes",
+  "baselineMs": 1.327,
+  "optimizedMs": 1.35,
+  "speedup": 0.984,
+  "winPercent": -1.673,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.06,
+    1.118,
+    1.361,
+    1.327,
+    1.335
+  ],
+  "optimizedSamplesMs": [
+    2.437,
+    1.35,
+    1.33,
+    1.326,
+    1.358
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:53.643Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 48 --output benchmarks/results/perf-candidate-048.json"
+}
