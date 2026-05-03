@@ -1,0 +1,33 @@
+{
+  "id": 62,
+  "idText": "062",
+  "title": "VertexTangentsHelper.update direct arrays",
+  "branch": "perf-vertextangentshelper-update",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "matrix4Vec3",
+  "details": "150000 vec3 items x 8 matrix4 passes",
+  "baselineMs": 3.724,
+  "optimizedMs": 2.595,
+  "speedup": 1.435,
+  "winPercent": 30.314,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    3.737,
+    3.704,
+    3.661,
+    3.724,
+    3.76
+  ],
+  "optimizedSamplesMs": [
+    2.611,
+    2.595,
+    2.602,
+    2.593,
+    2.593
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:55.242Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 62 --output benchmarks/results/perf-candidate-062.json"
+}
