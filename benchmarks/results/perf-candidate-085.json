@@ -1,0 +1,33 @@
+{
+  "id": 85,
+  "idText": "085",
+  "title": "PLYExporter ASCII face direct index loop",
+  "branch": "perf-plyexporter-ascii-faces",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "exportIndex",
+  "details": "1200000 exporter index reads",
+  "baselineMs": 0.63,
+  "optimizedMs": 0.629,
+  "speedup": 1.001,
+  "winPercent": 0.073,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.638,
+    0.628,
+    0.627,
+    0.63,
+    0.646
+  ],
+  "optimizedSamplesMs": [
+    0.626,
+    0.646,
+    0.629,
+    0.664,
+    0.603
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:57.689Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 85 --output benchmarks/results/perf-candidate-085.json"
+}
