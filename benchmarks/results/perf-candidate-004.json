@@ -1,0 +1,33 @@
+{
+  "id": 4,
+  "idText": "004",
+  "title": "BufferAttribute.applyNormalMatrix raw-array path",
+  "branch": "perf-bufferattribute-applynormalmatrix",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "normalMatrix",
+  "details": "140000 vec3 items x 8 transform+normalize passes",
+  "baselineMs": 9.784,
+  "optimizedMs": 2.778,
+  "speedup": 3.521,
+  "winPercent": 71.602,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    9.781,
+    9.717,
+    9.784,
+    9.831,
+    9.919
+  ],
+  "optimizedSamplesMs": [
+    2.778,
+    2.801,
+    2.797,
+    2.717,
+    2.746
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:36.193Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 4 --output benchmarks/results/perf-candidate-004.json"
+}
