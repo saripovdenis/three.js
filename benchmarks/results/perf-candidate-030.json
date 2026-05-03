@@ -1,0 +1,33 @@
+{
+  "id": 30,
+  "idText": "030",
+  "title": "Mesh.raycast direct index reads",
+  "branch": "perf-mesh-raycast-index",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "raycastIndex",
+  "details": "160000 indexed triangle reads",
+  "baselineMs": 0.588,
+  "optimizedMs": 0.637,
+  "speedup": 0.924,
+  "winPercent": -8.268,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.565,
+    0.588,
+    0.654,
+    0.583,
+    0.642
+  ],
+  "optimizedSamplesMs": [
+    0.614,
+    0.637,
+    0.631,
+    0.644,
+    0.642
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:39.554Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 30 --output benchmarks/results/perf-candidate-030.json"
+}
