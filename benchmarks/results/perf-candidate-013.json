@@ -1,0 +1,33 @@
+{
+  "id": 13,
+  "idText": "013",
+  "title": "BufferGeometry.computeTangents direct triangle reads",
+  "branch": "perf-buffergeometry-computetangents-triangle-read",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "triangleReads",
+  "details": "160000 indexed triangle reads",
+  "baselineMs": 0.58,
+  "optimizedMs": 0.65,
+  "speedup": 0.892,
+  "winPercent": -12.077,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.581,
+    0.58,
+    0.579,
+    0.58,
+    0.583
+  ],
+  "optimizedSamplesMs": [
+    0.653,
+    0.624,
+    0.65,
+    0.656,
+    0.631
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:37.680Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 13 --output benchmarks/results/perf-candidate-013.json"
+}
