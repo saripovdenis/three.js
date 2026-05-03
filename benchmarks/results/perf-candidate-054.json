@@ -1,0 +1,33 @@
+{
+  "id": 54,
+  "idText": "054",
+  "title": "MeshSurfaceSampler.sampleFace direct interpolation",
+  "branch": "perf-meshsurfacesampler-sampleface",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "sampleFace",
+  "details": "500000 barycentric face samples",
+  "baselineMs": 2.378,
+  "optimizedMs": 2.17,
+  "speedup": 1.096,
+  "winPercent": 8.764,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    2.361,
+    2.348,
+    2.378,
+    2.38,
+    2.383
+  ],
+  "optimizedSamplesMs": [
+    2.155,
+    1.936,
+    2.23,
+    2.323,
+    2.17
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:54.422Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 54 --output benchmarks/results/perf-candidate-054.json"
+}
