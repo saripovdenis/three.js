@@ -1,0 +1,33 @@
+{
+  "id": 37,
+  "idText": "037",
+  "title": "WireframeGeometry indexed direct position reads",
+  "branch": "perf-wireframegeometry-indexed",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "wireframeIndexed",
+  "details": "160000 indexed triangle reads",
+  "baselineMs": 0.61,
+  "optimizedMs": 0.649,
+  "speedup": 0.94,
+  "winPercent": -6.431,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.605,
+    0.61,
+    0.703,
+    0.6,
+    0.61
+  ],
+  "optimizedSamplesMs": [
+    0.644,
+    0.649,
+    0.657,
+    0.646,
+    0.654
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:40.161Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 37 --output benchmarks/results/perf-candidate-037.json"
+}
