@@ -1,0 +1,33 @@
+{
+  "id": 43,
+  "idText": "043",
+  "title": "BufferGeometryUtils.toTrianglesDrawMode direct index output",
+  "branch": "perf-bgu-totrianglesdrawmode",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "trianglesDrawMode",
+  "details": "1500000 generated entries into push vs pre-sized typed array",
+  "baselineMs": 5.823,
+  "optimizedMs": 0.856,
+  "speedup": 6.799,
+  "winPercent": 85.291,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    5.572,
+    5.823,
+    7.539,
+    6.726,
+    5.019
+  ],
+  "optimizedSamplesMs": [
+    0.957,
+    0.843,
+    0.856,
+    0.856,
+    0.901
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:40.845Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 43 --output benchmarks/results/perf-candidate-043.json"
+}
