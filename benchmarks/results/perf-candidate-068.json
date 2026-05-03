@@ -1,0 +1,33 @@
+{
+  "id": 68,
+  "idText": "068",
+  "title": "LineSegmentsGeometry.computeBoundingBox direct arrays",
+  "branch": "perf-linesegmentsgeometry-boundingbox",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "indexedBounds",
+  "details": "800000 indexed bounds reads",
+  "baselineMs": 5.033,
+  "optimizedMs": 3.755,
+  "speedup": 1.34,
+  "winPercent": 25.386,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    5.033,
+    5.095,
+    4.855,
+    5.023,
+    5.684
+  ],
+  "optimizedSamplesMs": [
+    3.778,
+    3.755,
+    3.731,
+    3.776,
+    3.468
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:55.942Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 68 --output benchmarks/results/perf-candidate-068.json"
+}
