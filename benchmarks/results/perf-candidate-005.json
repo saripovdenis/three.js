@@ -1,0 +1,33 @@
+{
+  "id": 5,
+  "idText": "005",
+  "title": "BufferAttribute.transformDirection raw-array path",
+  "branch": "perf-bufferattribute-transformdirection",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "directionMatrix4",
+  "details": "140000 vec3 items x 8 transform+normalize passes",
+  "baselineMs": 10.019,
+  "optimizedMs": 2.814,
+  "speedup": 3.56,
+  "winPercent": 71.913,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    10.578,
+    10.373,
+    9.649,
+    10.019,
+    9.674
+  ],
+  "optimizedSamplesMs": [
+    2.874,
+    2.791,
+    2.814,
+    2.809,
+    2.852
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:36.353Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 5 --output benchmarks/results/perf-candidate-005.json"
+}
