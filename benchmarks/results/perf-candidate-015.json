@@ -1,0 +1,33 @@
+{
+  "id": 15,
+  "idText": "015",
+  "title": "BufferGeometry.computeVertexNormals zero fill",
+  "branch": "perf-buffergeometry-normal-fill",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "zeroFill",
+  "details": "3000000 float components zeroed",
+  "baselineMs": 1.901,
+  "optimizedMs": 1.114,
+  "speedup": 1.707,
+  "winPercent": 41.422,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.901,
+    1.946,
+    2.902,
+    1.533,
+    1.619
+  ],
+  "optimizedSamplesMs": [
+    0.568,
+    1.114,
+    1.336,
+    1.131,
+    0.497
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:37.879Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 15 --output benchmarks/results/perf-candidate-015.json"
+}
