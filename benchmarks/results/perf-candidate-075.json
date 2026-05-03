@@ -1,0 +1,33 @@
+{
+  "id": 75,
+  "idText": "075",
+  "title": "OBJExporter mesh normal direct normal-matrix loop",
+  "branch": "perf-objexporter-mesh-normals",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "exportNormal",
+  "details": "140000 vec3 items x 8 transform+normalize passes",
+  "baselineMs": 10.158,
+  "optimizedMs": 2.872,
+  "speedup": 3.537,
+  "winPercent": 71.728,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    10.143,
+    10.936,
+    10.158,
+    10.473,
+    9.907
+  ],
+  "optimizedSamplesMs": [
+    2.872,
+    2.893,
+    2.97,
+    2.869,
+    2.85
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:56.662Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 75 --output benchmarks/results/perf-candidate-075.json"
+}
