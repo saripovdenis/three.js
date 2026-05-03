@@ -1,0 +1,33 @@
+{
+  "id": 57,
+  "idText": "057",
+  "title": "SimplifyModifier avoid per-vertex allocations",
+  "branch": "perf-simplifymodifier-noalloc",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "modifierAllocations",
+  "details": "1500000 generated entries into push vs pre-sized array",
+  "baselineMs": 5.902,
+  "optimizedMs": 1.451,
+  "speedup": 4.066,
+  "winPercent": 75.408,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    5.902,
+    7.423,
+    7.33,
+    5.563,
+    5.617
+  ],
+  "optimizedSamplesMs": [
+    1.451,
+    1.956,
+    1.575,
+    1.393,
+    1.403
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:54.753Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 57 --output benchmarks/results/perf-candidate-057.json"
+}
