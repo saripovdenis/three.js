@@ -1,0 +1,33 @@
+{
+  "id": 39,
+  "idText": "039",
+  "title": "BufferGeometryUtils.mergeGeometries preallocated index merge",
+  "branch": "perf-bgu-mergegeometries-index",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "preallocatedIndices",
+  "details": "1500000 generated entries into push vs pre-sized typed array",
+  "baselineMs": 5.799,
+  "optimizedMs": 0.84,
+  "speedup": 6.903,
+  "winPercent": 85.513,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    5.799,
+    5.768,
+    7.895,
+    6.731,
+    5.077
+  ],
+  "optimizedSamplesMs": [
+    0.877,
+    0.84,
+    0.864,
+    0.821,
+    0.797
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:40.413Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 39 --output benchmarks/results/perf-candidate-039.json"
+}
