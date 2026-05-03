@@ -1,0 +1,33 @@
+{
+  "id": 3,
+  "idText": "003",
+  "title": "BufferAttribute.applyMatrix4 raw-array path",
+  "branch": "perf-bufferattribute-applymatrix4",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "matrix4Vec3",
+  "details": "150000 vec3 items x 8 matrix4 passes",
+  "baselineMs": 3.61,
+  "optimizedMs": 2.535,
+  "speedup": 1.424,
+  "winPercent": 29.77,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    3.702,
+    3.571,
+    3.605,
+    3.66,
+    3.61
+  ],
+  "optimizedSamplesMs": [
+    2.524,
+    2.617,
+    2.559,
+    2.446,
+    2.535
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:36.037Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 3 --output benchmarks/results/perf-candidate-003.json"
+}
