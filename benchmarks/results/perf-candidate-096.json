@@ -1,0 +1,33 @@
+{
+  "id": 96,
+  "idText": "096",
+  "title": "VRMLLoader color conversion direct arrays",
+  "branch": "perf-vrmlloader-colors",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "colorConvert",
+  "details": "350000 RGB conversion triples",
+  "baselineMs": 4.975,
+  "optimizedMs": 5.314,
+  "speedup": 0.936,
+  "winPercent": -6.822,
+  "checksumDelta": null,
+  "baselineSamplesMs": [
+    5.501,
+    5.164,
+    4.921,
+    4.969,
+    4.975
+  ],
+  "optimizedSamplesMs": [
+    5.332,
+    5.314,
+    5.316,
+    5.169,
+    5.111
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:59.558Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 96 --output benchmarks/results/perf-candidate-096.json"
+}
