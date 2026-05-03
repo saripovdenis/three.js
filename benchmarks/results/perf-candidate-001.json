@@ -1,0 +1,33 @@
+{
+  "id": 1,
+  "idText": "001",
+  "title": "BufferAttribute.applyMatrix3 vec2 raw-array path",
+  "branch": "perf-bufferattribute-applymatrix3-vec2",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "matrix3Vec2",
+  "details": "180000 vec2 items x 8 matrix3 passes",
+  "baselineMs": 1.725,
+  "optimizedMs": 1.226,
+  "speedup": 1.406,
+  "winPercent": 28.898,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.662,
+    1.736,
+    1.712,
+    1.725,
+    1.765
+  ],
+  "optimizedSamplesMs": [
+    1.226,
+    1.195,
+    1.218,
+    1.232,
+    1.251
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:35.805Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 1 --output benchmarks/results/perf-candidate-001.json"
+}
