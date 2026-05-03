@@ -1,0 +1,33 @@
+{
+  "id": 16,
+  "idText": "016",
+  "title": "BufferGeometry.computeVertexNormals indexed direct arrays",
+  "branch": "perf-buffergeometry-indexed-normals",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "indexedNormals",
+  "details": "120000 indexed normal triangles",
+  "baselineMs": 1.762,
+  "optimizedMs": 1.189,
+  "speedup": 1.482,
+  "winPercent": 32.516,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.605,
+    1.792,
+    1.76,
+    1.796,
+    1.762
+  ],
+  "optimizedSamplesMs": [
+    1.195,
+    1.188,
+    1.178,
+    1.202,
+    1.189
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:37.971Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 16 --output benchmarks/results/perf-candidate-016.json"
+}
