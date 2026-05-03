@@ -1,0 +1,33 @@
+{
+  "id": 51,
+  "idText": "051",
+  "title": "SceneUtils.reduceVertices direct position reads",
+  "branch": "perf-sceneutils-reducevertices",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "reduceVertices",
+  "details": "900000 vec3 direct reads",
+  "baselineMs": 0.981,
+  "optimizedMs": 0.895,
+  "speedup": 1.096,
+  "winPercent": 8.76,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.982,
+    0.981,
+    0.977,
+    0.975,
+    0.983
+  ],
+  "optimizedSamplesMs": [
+    0.911,
+    0.91,
+    0.895,
+    0.869,
+    0.878
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:54.128Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 51 --output benchmarks/results/perf-candidate-051.json"
+}
