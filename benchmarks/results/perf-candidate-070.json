@@ -1,0 +1,33 @@
+{
+  "id": 70,
+  "idText": "070",
+  "title": "LineSegments2.raycast direct instance arrays",
+  "branch": "perf-linesegments2-raycast",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "fatLineRaycast",
+  "details": "160000 indexed triangle reads",
+  "baselineMs": 0.616,
+  "optimizedMs": 0.638,
+  "speedup": 0.965,
+  "winPercent": -3.58,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.618,
+    0.582,
+    0.616,
+    0.654,
+    0.601
+  ],
+  "optimizedSamplesMs": [
+    0.625,
+    0.621,
+    0.64,
+    0.638,
+    0.655
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:56.141Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 70 --output benchmarks/results/perf-candidate-070.json"
+}
