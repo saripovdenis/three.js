@@ -1,0 +1,33 @@
+{
+  "id": 29,
+  "idText": "029",
+  "title": "Mesh.getVertexPosition direct morph reads",
+  "branch": "perf-mesh-getvertexposition",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "morphVertex",
+  "details": "120000 vertices x 8 morph targets",
+  "baselineMs": 7.006,
+  "optimizedMs": 5.304,
+  "speedup": 1.321,
+  "winPercent": 24.298,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    6.944,
+    7.037,
+    6.908,
+    7.035,
+    7.006
+  ],
+  "optimizedSamplesMs": [
+    5.288,
+    5.406,
+    5.366,
+    5.15,
+    5.304
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:39.471Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 29 --output benchmarks/results/perf-candidate-029.json"
+}
