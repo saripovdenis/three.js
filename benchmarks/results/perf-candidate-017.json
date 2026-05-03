@@ -1,0 +1,33 @@
+{
+  "id": 17,
+  "idText": "017",
+  "title": "BufferGeometry.computeVertexNormals non-indexed direct arrays",
+  "branch": "perf-buffergeometry-nonindexed-normals",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "nonIndexedNormals",
+  "details": "120000 non-indexed normal triangles",
+  "baselineMs": 1.359,
+  "optimizedMs": 0.943,
+  "speedup": 1.442,
+  "winPercent": 30.632,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.298,
+    1.431,
+    1.356,
+    1.379,
+    1.359
+  ],
+  "optimizedSamplesMs": [
+    0.946,
+    0.926,
+    0.922,
+    0.943,
+    0.992
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:38.059Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 17 --output benchmarks/results/perf-candidate-017.json"
+}
