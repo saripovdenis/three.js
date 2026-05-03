@@ -1,0 +1,33 @@
+{
+  "id": 6,
+  "idText": "006",
+  "title": "InterleavedBufferAttribute.applyMatrix4 stride loop",
+  "branch": "perf-interleaved-applymatrix4",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "interleavedMatrix4",
+  "details": "120000 interleaved vec3 items, stride 8, x 8 passes",
+  "baselineMs": 10.513,
+  "optimizedMs": 4.175,
+  "speedup": 2.518,
+  "winPercent": 60.289,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    10.513,
+    10.587,
+    10.51,
+    10.717,
+    10.372
+  ],
+  "optimizedSamplesMs": [
+    4.102,
+    4.132,
+    4.217,
+    4.213,
+    4.175
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:36.527Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 6 --output benchmarks/results/perf-candidate-006.json"
+}
