@@ -1,0 +1,33 @@
+{
+  "id": 46,
+  "idText": "046",
+  "title": "BufferGeometryUtils.toCreasedNormals direct position reads",
+  "branch": "perf-bgu-creasednormals-read",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "triangleReads",
+  "details": "160000 indexed triangle reads",
+  "baselineMs": 0.627,
+  "optimizedMs": 0.679,
+  "speedup": 0.923,
+  "winPercent": -8.291,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.63,
+    0.625,
+    0.627,
+    0.63,
+    0.619
+  ],
+  "optimizedSamplesMs": [
+    0.679,
+    0.667,
+    0.682,
+    0.679,
+    0.68
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:41.179Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 46 --output benchmarks/results/perf-candidate-046.json"
+}
