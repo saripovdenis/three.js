@@ -1,0 +1,33 @@
+{
+  "id": 95,
+  "idText": "095",
+  "title": "DRACOLoader color conversion direct arrays",
+  "branch": "perf-dracoloader-colors",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "colorConvert",
+  "details": "350000 RGB conversion triples",
+  "baselineMs": 4.728,
+  "optimizedMs": 4.772,
+  "speedup": 0.991,
+  "winPercent": -0.947,
+  "checksumDelta": null,
+  "baselineSamplesMs": [
+    4.71,
+    4.716,
+    4.955,
+    4.933,
+    4.728
+  ],
+  "optimizedSamplesMs": [
+    4.762,
+    4.798,
+    4.772,
+    4.787,
+    4.757
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:59.412Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 95 --output benchmarks/results/perf-candidate-095.json"
+}
