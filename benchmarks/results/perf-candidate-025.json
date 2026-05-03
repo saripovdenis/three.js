@@ -1,0 +1,33 @@
+{
+  "id": 25,
+  "idText": "025",
+  "title": "SkinnedMesh.applyBoneTransform direct skin arrays",
+  "branch": "perf-skinnedmesh-applybonetransform",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "skinBoneReads",
+  "details": "900000 vec3 direct reads",
+  "baselineMs": 0.996,
+  "optimizedMs": 0.881,
+  "speedup": 1.13,
+  "winPercent": 11.471,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.996,
+    0.988,
+    0.987,
+    1.007,
+    1.01
+  ],
+  "optimizedSamplesMs": [
+    0.883,
+    0.884,
+    0.88,
+    0.881,
+    0.878
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:38.970Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 25 --output benchmarks/results/perf-candidate-025.json"
+}
