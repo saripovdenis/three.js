@@ -1,0 +1,33 @@
+{
+  "id": 11,
+  "idText": "011",
+  "title": "BufferGeometry.computeBoundingSphere relative morph scan",
+  "branch": "perf-buffergeometry-boundingsphere-relative-morph",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "morphRelative",
+  "details": "120000 vertices x 8 morph targets",
+  "baselineMs": 6.952,
+  "optimizedMs": 5.219,
+  "speedup": 1.332,
+  "winPercent": 24.931,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    6.909,
+    6.952,
+    6.99,
+    6.972,
+    6.89
+  ],
+  "optimizedSamplesMs": [
+    5.058,
+    5.248,
+    5.173,
+    5.219,
+    5.353
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:37.334Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 11 --output benchmarks/results/perf-candidate-011.json"
+}
