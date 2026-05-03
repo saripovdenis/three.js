@@ -1,0 +1,33 @@
+{
+  "id": 22,
+  "idText": "022",
+  "title": "Triangle.getInterpolatedAttribute direct reads",
+  "branch": "perf-triangle-interpolated-attribute",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "sampleFace",
+  "details": "500000 barycentric face samples",
+  "baselineMs": 1.97,
+  "optimizedMs": 1.918,
+  "speedup": 1.027,
+  "winPercent": 2.625,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.989,
+    1.969,
+    1.97,
+    1.973,
+    1.881
+  ],
+  "optimizedSamplesMs": [
+    1.901,
+    1.917,
+    1.918,
+    1.962,
+    1.942
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:38.634Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 22 --output benchmarks/results/perf-candidate-022.json"
+}
