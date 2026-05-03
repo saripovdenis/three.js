@@ -1,0 +1,33 @@
+{
+  "id": 67,
+  "idText": "067",
+  "title": "PositionalAudioHelper trigonometry reuse",
+  "branch": "perf-positionalaudiohelper-trig",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "trigHelper",
+  "details": "1500000 generated entries into push vs pre-sized array",
+  "baselineMs": 6.26,
+  "optimizedMs": 1.415,
+  "speedup": 4.425,
+  "winPercent": 77.403,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    5.889,
+    7.802,
+    7.414,
+    5.742,
+    6.26
+  ],
+  "optimizedSamplesMs": [
+    1.396,
+    2.122,
+    1.418,
+    1.414,
+    1.415
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:55.807Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 67 --output benchmarks/results/perf-candidate-067.json"
+}
