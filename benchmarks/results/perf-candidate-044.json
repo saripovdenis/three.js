@@ -1,0 +1,33 @@
+{
+  "id": 44,
+  "idText": "044",
+  "title": "BufferGeometryUtils.computeMorphedAttributes direct index reads",
+  "branch": "perf-bgu-morphedattrs-index",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "indexReads",
+  "details": "1200000 exporter index reads",
+  "baselineMs": 0.618,
+  "optimizedMs": 0.624,
+  "speedup": 0.99,
+  "winPercent": -1.024,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.618,
+    0.67,
+    0.691,
+    0.617,
+    0.596
+  ],
+  "optimizedSamplesMs": [
+    0.589,
+    0.624,
+    0.598,
+    0.652,
+    0.628
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:40.921Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 44 --output benchmarks/results/perf-candidate-044.json"
+}
