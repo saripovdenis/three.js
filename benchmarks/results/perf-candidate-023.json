@@ -1,0 +1,33 @@
+{
+  "id": 23,
+  "idText": "023",
+  "title": "Triangle.setFromAttributeAndIndices direct reads",
+  "branch": "perf-triangle-setfromattribute",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "triangleReads",
+  "details": "160000 indexed triangle reads",
+  "baselineMs": 0.578,
+  "optimizedMs": 0.642,
+  "speedup": 0.9,
+  "winPercent": -11.137,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.567,
+    0.578,
+    0.595,
+    0.573,
+    0.604
+  ],
+  "optimizedSamplesMs": [
+    0.643,
+    0.642,
+    0.628,
+    0.642,
+    0.713
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:38.717Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 23 --output benchmarks/results/perf-candidate-023.json"
+}
