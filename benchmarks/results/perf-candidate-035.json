@@ -1,0 +1,33 @@
+{
+  "id": 35,
+  "idText": "035",
+  "title": "LineSegments.computeLineDistances direct loop",
+  "branch": "perf-linesegments-computelinedistances",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "lineSegmentDistances",
+  "details": "900000 vec3 direct reads",
+  "baselineMs": 1.001,
+  "optimizedMs": 0.857,
+  "speedup": 1.168,
+  "winPercent": 14.417,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.982,
+    0.982,
+    1.017,
+    1.007,
+    1.001
+  ],
+  "optimizedSamplesMs": [
+    0.836,
+    0.819,
+    0.857,
+    0.868,
+    0.873
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:39.995Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 35 --output benchmarks/results/perf-candidate-035.json"
+}
