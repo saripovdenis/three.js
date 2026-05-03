@@ -1,0 +1,33 @@
+{
+  "id": 63,
+  "idText": "063",
+  "title": "TextureHelper cube UVW direction direct arrays",
+  "branch": "perf-texturehelper-cube-uvw",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "normalizeNormals",
+  "details": "400000 normal vectors normalized",
+  "baselineMs": 1.327,
+  "optimizedMs": 0.826,
+  "speedup": 1.606,
+  "winPercent": 37.736,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.316,
+    1.417,
+    1.393,
+    1.311,
+    1.327
+  ],
+  "optimizedSamplesMs": [
+    0.826,
+    0.824,
+    0.818,
+    0.977,
+    1.943
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:55.330Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 63 --output benchmarks/results/perf-candidate-063.json"
+}
