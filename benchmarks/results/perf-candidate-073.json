@@ -1,0 +1,33 @@
+{
+  "id": 73,
+  "idText": "073",
+  "title": "WebGPU Wireframe computeLineDistances direct arrays",
+  "branch": "perf-webgpu-wireframe-distances",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "lineSegmentDistances",
+  "details": "900000 vec3 direct reads",
+  "baselineMs": 0.987,
+  "optimizedMs": 0.882,
+  "speedup": 1.118,
+  "winPercent": 10.588,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.973,
+    1.003,
+    1.038,
+    0.976,
+    0.987
+  ],
+  "optimizedSamplesMs": [
+    0.876,
+    0.882,
+    0.884,
+    0.892,
+    0.882
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:56.409Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 73 --output benchmarks/results/perf-candidate-073.json"
+}
