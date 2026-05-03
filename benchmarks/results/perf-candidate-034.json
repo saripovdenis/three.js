@@ -1,0 +1,33 @@
+{
+  "id": 34,
+  "idText": "034",
+  "title": "Points.raycast direct position reads",
+  "branch": "perf-points-raycast-position",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "pointsRaycast",
+  "details": "900000 vec3 direct reads",
+  "baselineMs": 0.986,
+  "optimizedMs": 0.882,
+  "speedup": 1.118,
+  "winPercent": 10.552,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.964,
+    0.979,
+    0.997,
+    0.986,
+    1.021
+  ],
+  "optimizedSamplesMs": [
+    0.882,
+    0.891,
+    0.965,
+    0.846,
+    0.817
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:39.904Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 34 --output benchmarks/results/perf-candidate-034.json"
+}
