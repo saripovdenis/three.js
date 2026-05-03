@@ -1,0 +1,33 @@
+{
+  "id": 7,
+  "idText": "007",
+  "title": "InterleavedBufferAttribute.applyNormalMatrix stride loop",
+  "branch": "perf-interleaved-applynormalmatrix",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "interleavedNormal",
+  "details": "120000 interleaved vec3 items, stride 8, x 8 passes",
+  "baselineMs": 11.117,
+  "optimizedMs": 3.837,
+  "speedup": 2.897,
+  "winPercent": 65.485,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    11.145,
+    11.205,
+    11.02,
+    11.117,
+    11.066
+  ],
+  "optimizedSamplesMs": [
+    3.828,
+    3.881,
+    3.909,
+    3.71,
+    3.837
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:36.712Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 7 --output benchmarks/results/perf-candidate-007.json"
+}
