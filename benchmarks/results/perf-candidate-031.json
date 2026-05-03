@@ -1,0 +1,33 @@
+{
+  "id": 31,
+  "idText": "031",
+  "title": "Mesh.raycast grouped direct index reads",
+  "branch": "perf-mesh-raycast-group-index",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "raycastIndexGrouped",
+  "details": "160000 indexed triangle reads",
+  "baselineMs": 0.596,
+  "optimizedMs": 0.661,
+  "speedup": 0.902,
+  "winPercent": -10.918,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.58,
+    0.583,
+    0.622,
+    0.596,
+    0.604
+  ],
+  "optimizedSamplesMs": [
+    0.654,
+    0.662,
+    0.661,
+    0.654,
+    0.73
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:39.638Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 31 --output benchmarks/results/perf-candidate-031.json"
+}
