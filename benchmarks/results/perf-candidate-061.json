@@ -1,0 +1,33 @@
+{
+  "id": 61,
+  "idText": "061",
+  "title": "VertexNormalsHelper.update direct arrays",
+  "branch": "perf-vertexnormalshelper-update",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "matrix4Vec3",
+  "details": "150000 vec3 items x 8 matrix4 passes",
+  "baselineMs": 3.781,
+  "optimizedMs": 2.631,
+  "speedup": 1.437,
+  "winPercent": 30.409,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    4.004,
+    3.674,
+    3.981,
+    3.755,
+    3.781
+  ],
+  "optimizedSamplesMs": [
+    2.631,
+    2.655,
+    2.591,
+    2.597,
+    2.709
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:55.122Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 61 --output benchmarks/results/perf-candidate-061.json"
+}
