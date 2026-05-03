@@ -1,0 +1,33 @@
+{
+  "id": 78,
+  "idText": "078",
+  "title": "OBJExporter line/points direct vertex and color reads",
+  "branch": "perf-objexporter-lines-points",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "exportVectorColor",
+  "details": "400000 exporter 3D vector reads",
+  "baselineMs": 1.477,
+  "optimizedMs": 1.435,
+  "speedup": 1.029,
+  "winPercent": 2.841,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.545,
+    1.437,
+    1.47,
+    1.477,
+    1.478
+  ],
+  "optimizedSamplesMs": [
+    1.428,
+    1.439,
+    1.435,
+    1.428,
+    1.457
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:56.915Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 78 --output benchmarks/results/perf-candidate-078.json"
+}
