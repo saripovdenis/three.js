@@ -1,0 +1,33 @@
+{
+  "id": 19,
+  "idText": "019",
+  "title": "BufferGeometry.toNonIndexed unroll itemSize 3",
+  "branch": "perf-buffergeometry-tononindexed-vec3",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "toNonIndexedVec3",
+  "details": "600000 index expansions, itemSize 3",
+  "baselineMs": 5.482,
+  "optimizedMs": 3.112,
+  "speedup": 1.762,
+  "winPercent": 43.24,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    5.293,
+    4.983,
+    5.482,
+    5.683,
+    5.493
+  ],
+  "optimizedSamplesMs": [
+    3.112,
+    3.371,
+    4.144,
+    2.936,
+    2.941
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:38.277Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 19 --output benchmarks/results/perf-candidate-019.json"
+}
