@@ -1,0 +1,33 @@
+{
+  "id": 69,
+  "idText": "069",
+  "title": "LineSegmentsGeometry.computeBoundingSphere direct arrays",
+  "branch": "perf-linesegmentsgeometry-boundingsphere",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "indexedSphere",
+  "details": "800000 indexed sphere reads",
+  "baselineMs": 3.346,
+  "optimizedMs": 2.637,
+  "speedup": 1.269,
+  "winPercent": 21.207,
+  "checksumDelta": null,
+  "baselineSamplesMs": [
+    3.346,
+    3.241,
+    3.365,
+    3.415,
+    3.24
+  ],
+  "optimizedSamplesMs": [
+    2.605,
+    2.704,
+    2.62,
+    2.659,
+    2.637
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:56.057Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 69 --output benchmarks/results/perf-candidate-069.json"
+}
