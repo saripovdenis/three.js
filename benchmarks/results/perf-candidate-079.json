@@ -1,0 +1,33 @@
+{
+  "id": 79,
+  "idText": "079",
+  "title": "STLExporter direct index reads",
+  "branch": "perf-stlexporter-index",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "exportIndex",
+  "details": "1200000 exporter index reads",
+  "baselineMs": 0.617,
+  "optimizedMs": 0.636,
+  "speedup": 0.97,
+  "winPercent": -3.129,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.617,
+    0.648,
+    0.608,
+    0.617,
+    0.631
+  ],
+  "optimizedSamplesMs": [
+    0.636,
+    0.636,
+    0.77,
+    0.616,
+    0.588
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:56.990Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 79 --output benchmarks/results/perf-candidate-079.json"
+}
