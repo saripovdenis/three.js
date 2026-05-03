@@ -1,0 +1,33 @@
+{
+  "id": 97,
+  "idText": "097",
+  "title": "PCDLoader preallocate parsed attribute arrays",
+  "branch": "perf-pcdloader-preallocate",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "pcdPrealloc",
+  "details": "250000 PCD point attribute appends",
+  "baselineMs": 7.086,
+  "optimizedMs": 1.456,
+  "speedup": 4.866,
+  "winPercent": 79.45,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    7.243,
+    7.366,
+    7.086,
+    6.987,
+    6.974
+  ],
+  "optimizedSamplesMs": [
+    1.445,
+    1.441,
+    1.46,
+    1.456,
+    1.496
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:59.704Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 97 --output benchmarks/results/perf-candidate-097.json"
+}
