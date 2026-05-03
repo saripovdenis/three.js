@@ -1,0 +1,33 @@
+{
+  "id": 76,
+  "idText": "076",
+  "title": "OBJExporter UV direct loop",
+  "branch": "perf-objexporter-uvs",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "exportUv",
+  "details": "400000 exporter 2D vector reads",
+  "baselineMs": 1.329,
+  "optimizedMs": 1.32,
+  "speedup": 1.007,
+  "winPercent": 0.671,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.385,
+    1.329,
+    1.307,
+    1.339,
+    1.321
+  ],
+  "optimizedSamplesMs": [
+    1.32,
+    1.337,
+    1.359,
+    1.273,
+    1.288
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:56.749Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 76 --output benchmarks/results/perf-candidate-076.json"
+}
