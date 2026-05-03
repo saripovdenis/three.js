@@ -1,0 +1,33 @@
+{
+  "id": 38,
+  "idText": "038",
+  "title": "WireframeGeometry non-indexed direct position reads",
+  "branch": "perf-wireframegeometry-nonindexed",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "wireframeNonIndexed",
+  "details": "1500000 generated entries into push vs pre-sized array",
+  "baselineMs": 6.131,
+  "optimizedMs": 1.514,
+  "speedup": 4.049,
+  "winPercent": 75.305,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    6.131,
+    7.825,
+    7.163,
+    5.707,
+    5.819
+  ],
+  "optimizedSamplesMs": [
+    1.514,
+    1.975,
+    1.498,
+    1.439,
+    1.57
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:40.290Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 38 --output benchmarks/results/perf-candidate-038.json"
+}
