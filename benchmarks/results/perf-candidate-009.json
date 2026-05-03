@@ -1,0 +1,33 @@
+{
+  "id": 9,
+  "idText": "009",
+  "title": "BufferGeometry.computeBoundingSphere direct base scan",
+  "branch": "perf-buffergeometry-boundingsphere-base",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "boundingSphere",
+  "details": "500000 positions x 4 radius scans",
+  "baselineMs": 2.979,
+  "optimizedMs": 2.694,
+  "speedup": 1.106,
+  "winPercent": 9.586,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    2.979,
+    2.979,
+    3.004,
+    2.973,
+    2.988
+  ],
+  "optimizedSamplesMs": [
+    2.773,
+    2.587,
+    2.653,
+    2.694,
+    2.757
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:37.012Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 9 --output benchmarks/results/perf-candidate-009.json"
+}
