@@ -1,0 +1,33 @@
+{
+  "id": 74,
+  "idText": "074",
+  "title": "OBJExporter mesh vertex direct affine loop",
+  "branch": "perf-objexporter-mesh-vertices",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "exportVector",
+  "details": "400000 exporter 3D vector reads",
+  "baselineMs": 1.482,
+  "optimizedMs": 1.43,
+  "speedup": 1.037,
+  "winPercent": 3.558,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.482,
+    1.488,
+    1.474,
+    1.569,
+    1.393
+  ],
+  "optimizedSamplesMs": [
+    1.436,
+    1.43,
+    1.422,
+    1.44,
+    1.423
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:56.500Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 74 --output benchmarks/results/perf-candidate-074.json"
+}
