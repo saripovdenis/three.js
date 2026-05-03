@@ -1,0 +1,33 @@
+{
+  "id": 90,
+  "idText": "090",
+  "title": "GLTFExporter accessor min/max duplicate path",
+  "branch": "perf-gltfexporter-accessor-minmax",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "minMax",
+  "details": "800000 itemSize-3 accessor min/max scan",
+  "baselineMs": 2.371,
+  "optimizedMs": 2.687,
+  "speedup": 0.882,
+  "winPercent": -13.34,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    2.332,
+    2.335,
+    2.381,
+    2.371,
+    2.382
+  ],
+  "optimizedSamplesMs": [
+    2.685,
+    2.687,
+    2.726,
+    2.715,
+    2.684
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:58.774Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 90 --output benchmarks/results/perf-candidate-090.json"
+}
