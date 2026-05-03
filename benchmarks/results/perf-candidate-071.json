@@ -1,0 +1,33 @@
+{
+  "id": 71,
+  "idText": "071",
+  "title": "WebGPU LineSegments2.raycast direct instance arrays",
+  "branch": "perf-webgpu-linesegments2-raycast",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "fatLineRaycast",
+  "details": "160000 indexed triangle reads",
+  "baselineMs": 0.609,
+  "optimizedMs": 0.674,
+  "speedup": 0.905,
+  "winPercent": -10.55,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.584,
+    0.622,
+    0.595,
+    0.609,
+    0.619
+  ],
+  "optimizedSamplesMs": [
+    0.689,
+    0.661,
+    0.661,
+    0.674,
+    0.689
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:56.225Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 71 --output benchmarks/results/perf-candidate-071.json"
+}
