@@ -1,0 +1,33 @@
+{
+  "id": 20,
+  "idText": "020",
+  "title": "BufferGeometry.toNonIndexed non-interleaved copy fast path",
+  "branch": "perf-buffergeometry-tononindexed-copy",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "toNonIndexedCopy",
+  "details": "600000 index expansions, itemSize 4",
+  "baselineMs": 7.04,
+  "optimizedMs": 3.542,
+  "speedup": 1.988,
+  "winPercent": 49.689,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    6.667,
+    6.715,
+    7.144,
+    7.04,
+    7.06
+  ],
+  "optimizedSamplesMs": [
+    3.542,
+    3.543,
+    3.536,
+    3.598,
+    3.538
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:38.422Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 20 --output benchmarks/results/perf-candidate-020.json"
+}
