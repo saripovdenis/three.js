@@ -1,0 +1,33 @@
+{
+  "id": 83,
+  "idText": "083",
+  "title": "PLYExporter binary face direct index loop",
+  "branch": "perf-plyexporter-binary-faces",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "exportIndex",
+  "details": "1200000 exporter index reads",
+  "baselineMs": 0.65,
+  "optimizedMs": 0.637,
+  "speedup": 1.021,
+  "winPercent": 2.012,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.639,
+    0.656,
+    0.65,
+    0.657,
+    0.632
+  ],
+  "optimizedSamplesMs": [
+    0.649,
+    0.63,
+    0.636,
+    0.641,
+    0.637
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:57.325Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 83 --output benchmarks/results/perf-candidate-083.json"
+}
