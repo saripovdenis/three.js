@@ -1,0 +1,33 @@
+{
+  "id": 27,
+  "idText": "027",
+  "title": "BatchedMesh.getBoundingBoxAt direct arrays",
+  "branch": "perf-batchedmesh-boundingbox",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "indexedBounds",
+  "details": "800000 indexed bounds reads",
+  "baselineMs": 4.885,
+  "optimizedMs": 3.673,
+  "speedup": 1.33,
+  "winPercent": 24.804,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    5.021,
+    4.812,
+    4.885,
+    4.914,
+    4.835
+  ],
+  "optimizedSamplesMs": [
+    3.71,
+    3.673,
+    3.745,
+    3.552,
+    3.639
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:39.182Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 27 --output benchmarks/results/perf-candidate-027.json"
+}
