@@ -1,0 +1,33 @@
+{
+  "id": 56,
+  "idText": "056",
+  "title": "Octree.fromGraphNode direct triangle extraction",
+  "branch": "perf-octree-fromgraphnode",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "triangleObjectReuse",
+  "details": "160000 indexed triangle reads",
+  "baselineMs": 0.605,
+  "optimizedMs": 0.661,
+  "speedup": 0.915,
+  "winPercent": -9.311,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.662,
+    0.586,
+    0.586,
+    0.611,
+    0.605
+  ],
+  "optimizedSamplesMs": [
+    0.671,
+    0.652,
+    0.661,
+    0.652,
+    0.672
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:54.625Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 56 --output benchmarks/results/perf-candidate-056.json"
+}
