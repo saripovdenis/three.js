@@ -1,0 +1,33 @@
+{
+  "id": 87,
+  "idText": "087",
+  "title": "USDZExporter buildVector3Array direct reads",
+  "branch": "perf-usdzexporter-vector3array",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "stringVec3",
+  "details": "120000 pre-sized vs push string token writes, components 3",
+  "baselineMs": 22.161,
+  "optimizedMs": 20.325,
+  "speedup": 1.09,
+  "winPercent": 8.286,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    22.161,
+    22.128,
+    24.344,
+    29.967,
+    20.814
+  ],
+  "optimizedSamplesMs": [
+    23.287,
+    20.325,
+    19.885,
+    22.753,
+    19.848
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:58.198Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 87 --output benchmarks/results/perf-candidate-087.json"
+}
