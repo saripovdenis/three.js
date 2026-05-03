@@ -1,0 +1,33 @@
+{
+  "id": 18,
+  "idText": "018",
+  "title": "BufferGeometry.normalizeNormals direct array loop",
+  "branch": "perf-buffergeometry-normalizenormals",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "normalizeNormals",
+  "details": "400000 normal vectors normalized",
+  "baselineMs": 1.336,
+  "optimizedMs": 0.677,
+  "speedup": 1.975,
+  "winPercent": 49.359,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.163,
+    1.123,
+    1.344,
+    1.336,
+    1.348
+  ],
+  "optimizedSamplesMs": [
+    0.695,
+    0.677,
+    0.675,
+    0.735,
+    0.671
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:38.148Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 18 --output benchmarks/results/perf-candidate-018.json"
+}
