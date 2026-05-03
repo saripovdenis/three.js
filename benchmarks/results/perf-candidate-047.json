@@ -1,0 +1,33 @@
+{
+  "id": 47,
+  "idText": "047",
+  "title": "BufferGeometryUtils.toCreasedNormals reuse face normal object",
+  "branch": "perf-bgu-creasednormals-noalloc",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "tangentAccumulators",
+  "details": "300000 tangent accumulator triples",
+  "baselineMs": 12.653,
+  "optimizedMs": 0.634,
+  "speedup": 19.969,
+  "winPercent": 94.992,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    10.148,
+    12.653,
+    16.422,
+    25.213,
+    7.601
+  ],
+  "optimizedSamplesMs": [
+    0.634,
+    0.621,
+    0.621,
+    0.664,
+    0.749
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:41.448Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 47 --output benchmarks/results/perf-candidate-047.json"
+}
