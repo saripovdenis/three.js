@@ -1,0 +1,33 @@
+{
+  "id": 88,
+  "idText": "088",
+  "title": "USDZExporter buildVector2Array direct reads",
+  "branch": "perf-usdzexporter-vector2array",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "stringVec2",
+  "details": "160000 pre-sized vs push string token writes, components 2",
+  "baselineMs": 19.074,
+  "optimizedMs": 17.434,
+  "speedup": 1.094,
+  "winPercent": 8.597,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    22.431,
+    17.138,
+    19.074,
+    17.564,
+    21.142
+  ],
+  "optimizedSamplesMs": [
+    17.989,
+    22.116,
+    16.717,
+    17.363,
+    17.434
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:58.544Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 88 --output benchmarks/results/perf-candidate-088.json"
+}
