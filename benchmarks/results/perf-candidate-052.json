@@ -1,0 +1,33 @@
+{
+  "id": 52,
+  "idText": "052",
+  "title": "UVsDebug direct index and UV reads",
+  "branch": "perf-uvsdebug-direct-reads",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "uvIndexReads",
+  "details": "600000 index expansions, itemSize 2",
+  "baselineMs": 3.903,
+  "optimizedMs": 2.569,
+  "speedup": 1.519,
+  "winPercent": 34.171,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    3.555,
+    3.605,
+    3.907,
+    3.963,
+    3.903
+  ],
+  "optimizedSamplesMs": [
+    2.602,
+    2.46,
+    2.506,
+    2.569,
+    2.595
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:54.240Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 52 --output benchmarks/results/perf-candidate-052.json"
+}
