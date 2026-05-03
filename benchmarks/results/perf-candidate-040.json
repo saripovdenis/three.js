@@ -1,0 +1,33 @@
+{
+  "id": 40,
+  "idText": "040",
+  "title": "BufferGeometryUtils.deinterleaveAttribute direct copy",
+  "branch": "perf-bgu-deinterleaveattribute",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "stridedCopy",
+  "details": "350000 interleaved items copied stride 8 -> itemSize 3",
+  "baselineMs": 3.31,
+  "optimizedMs": 0.837,
+  "speedup": 3.953,
+  "winPercent": 74.703,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    3.216,
+    3.31,
+    3.445,
+    3.268,
+    3.356
+  ],
+  "optimizedSamplesMs": [
+    0.842,
+    0.837,
+    0.838,
+    0.825,
+    0.821
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:40.520Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 40 --output benchmarks/results/perf-candidate-040.json"
+}
