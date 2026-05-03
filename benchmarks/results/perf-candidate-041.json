@@ -1,0 +1,33 @@
+{
+  "id": 41,
+  "idText": "041",
+  "title": "BufferGeometryUtils.mergeVertices direct hash reads",
+  "branch": "perf-bgu-mergevertices-hash",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "hashReads",
+  "details": "180000 vertex hashes across position/normal/uv",
+  "baselineMs": 0.283,
+  "optimizedMs": 0.293,
+  "speedup": 0.967,
+  "winPercent": -3.398,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.273,
+    0.278,
+    0.308,
+    0.348,
+    0.283
+  ],
+  "optimizedSamplesMs": [
+    0.273,
+    0.293,
+    0.298,
+    0.29,
+    0.302
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:40.597Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 41 --output benchmarks/results/perf-candidate-041.json"
+}
