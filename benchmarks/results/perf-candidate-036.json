@@ -1,0 +1,33 @@
+{
+  "id": 36,
+  "idText": "036",
+  "title": "EdgesGeometry indexed direct position reads",
+  "branch": "perf-edgesgeometry-indexed",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "triangleReads",
+  "details": "160000 indexed triangle reads",
+  "baselineMs": 0.581,
+  "optimizedMs": 0.66,
+  "speedup": 0.88,
+  "winPercent": -13.584,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.58,
+    0.581,
+    0.578,
+    0.601,
+    0.594
+  ],
+  "optimizedSamplesMs": [
+    0.64,
+    0.66,
+    0.659,
+    0.667,
+    0.667
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:40.077Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 36 --output benchmarks/results/perf-candidate-036.json"
+}
