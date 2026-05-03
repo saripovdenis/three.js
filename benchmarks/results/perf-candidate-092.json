@@ -1,0 +1,33 @@
+{
+  "id": 92,
+  "idText": "092",
+  "title": "GLTFExporter createNormalizedNormalAttribute direct loop",
+  "branch": "perf-gltfexporter-normalize-normals",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "normalizeNormals",
+  "details": "400000 normal vectors normalized",
+  "baselineMs": 1.317,
+  "optimizedMs": 0.854,
+  "speedup": 1.543,
+  "winPercent": 35.181,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.339,
+    1.288,
+    1.299,
+    1.317,
+    1.35
+  ],
+  "optimizedSamplesMs": [
+    0.854,
+    0.837,
+    0.84,
+    0.986,
+    1.954
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:58.956Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 92 --output benchmarks/results/perf-candidate-092.json"
+}
