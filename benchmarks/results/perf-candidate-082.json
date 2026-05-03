@@ -1,0 +1,33 @@
+{
+  "id": 82,
+  "idText": "082",
+  "title": "PLYExporter binary UV/color direct loop",
+  "branch": "perf-plyexporter-binary-uv-color",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "exportUvColor",
+  "details": "400000 exporter 2D vector reads",
+  "baselineMs": 1.348,
+  "optimizedMs": 1.32,
+  "speedup": 1.021,
+  "winPercent": 2.065,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.348,
+    1.356,
+    1.326,
+    1.324,
+    1.351
+  ],
+  "optimizedSamplesMs": [
+    1.34,
+    1.312,
+    1.32,
+    1.322,
+    1.318
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:57.249Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 82 --output benchmarks/results/perf-candidate-082.json"
+}
