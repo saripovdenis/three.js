@@ -1,0 +1,33 @@
+{
+  "id": 98,
+  "idText": "098",
+  "title": "PCDLoader hoist field lookups and rgb temp",
+  "branch": "perf-pcdloader-hoist-fields",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "pcdHoist",
+  "details": "500000 PCD rows with field lookup hoisted",
+  "baselineMs": 5.453,
+  "optimizedMs": 0.749,
+  "speedup": 7.284,
+  "winPercent": 86.272,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    5.45,
+    5.453,
+    5.47,
+    5.473,
+    5.445
+  ],
+  "optimizedSamplesMs": [
+    0.746,
+    0.754,
+    0.743,
+    0.762,
+    0.749
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:59.830Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 98 --output benchmarks/results/perf-candidate-098.json"
+}
