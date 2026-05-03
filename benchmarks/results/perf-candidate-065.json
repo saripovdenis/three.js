@@ -1,0 +1,33 @@
+{
+  "id": 65,
+  "idText": "065",
+  "title": "TextureHelperGPU cube UVW direct arrays",
+  "branch": "perf-texturehelpergpu-cube-uvw",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "normalizeNormals",
+  "details": "400000 normal vectors normalized",
+  "baselineMs": 1.359,
+  "optimizedMs": 0.792,
+  "speedup": 1.717,
+  "winPercent": 41.749,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.366,
+    1.286,
+    1.359,
+    1.363,
+    1.107
+  ],
+  "optimizedSamplesMs": [
+    0.643,
+    0.671,
+    0.793,
+    0.821,
+    0.792
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:55.547Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 65 --output benchmarks/results/perf-candidate-065.json"
+}
