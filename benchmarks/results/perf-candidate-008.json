@@ -1,0 +1,33 @@
+{
+  "id": 8,
+  "idText": "008",
+  "title": "InterleavedBufferAttribute.transformDirection stride loop",
+  "branch": "perf-interleaved-transformdirection",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "interleavedDirection",
+  "details": "120000 interleaved vec3 items, stride 8, x 8 passes",
+  "baselineMs": 11.17,
+  "optimizedMs": 4.197,
+  "speedup": 2.661,
+  "winPercent": 62.423,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    11.17,
+    11.202,
+    10.936,
+    11.318,
+    10.904
+  ],
+  "optimizedSamplesMs": [
+    4.132,
+    4.329,
+    4.197,
+    4.304,
+    4.17
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:36.893Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 8 --output benchmarks/results/perf-candidate-008.json"
+}
