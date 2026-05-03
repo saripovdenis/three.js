@@ -1,0 +1,33 @@
+{
+  "id": 10,
+  "idText": "010",
+  "title": "BufferGeometry.computeBoundingSphere absolute morph scan",
+  "branch": "perf-buffergeometry-boundingsphere-morph",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "morphAbsolute",
+  "details": "120000 vertices x 8 morph targets",
+  "baselineMs": 5.9,
+  "optimizedMs": 3.025,
+  "speedup": 1.95,
+  "winPercent": 48.723,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    5.755,
+    5.993,
+    5.983,
+    5.9,
+    5.843
+  ],
+  "optimizedSamplesMs": [
+    2.924,
+    3.017,
+    3.051,
+    3.086,
+    3.025
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:37.158Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 10 --output benchmarks/results/perf-candidate-010.json"
+}
