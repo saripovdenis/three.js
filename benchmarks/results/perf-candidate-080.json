@@ -1,0 +1,33 @@
+{
+  "id": 80,
+  "idText": "080",
+  "title": "STLExporter writeFace direct position reads",
+  "branch": "perf-stlexporter-writeface",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "exportFace",
+  "details": "160000 indexed triangle reads",
+  "baselineMs": 0.6,
+  "optimizedMs": 0.67,
+  "speedup": 0.896,
+  "winPercent": -11.66,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.599,
+    0.6,
+    0.622,
+    0.593,
+    0.616
+  ],
+  "optimizedSamplesMs": [
+    0.665,
+    0.665,
+    0.67,
+    0.676,
+    0.676
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:57.073Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 80 --output benchmarks/results/perf-candidate-080.json"
+}
