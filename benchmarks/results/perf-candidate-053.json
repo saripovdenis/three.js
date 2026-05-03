@@ -1,0 +1,33 @@
+{
+  "id": 53,
+  "idText": "053",
+  "title": "MeshSurfaceSampler.build direct weighted face scan",
+  "branch": "perf-meshsurfacesampler-build",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "surfaceBuild",
+  "details": "160000 indexed triangle reads",
+  "baselineMs": 0.576,
+  "optimizedMs": 0.607,
+  "speedup": 0.95,
+  "winPercent": -5.309,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.593,
+    0.576,
+    0.663,
+    0.565,
+    0.565
+  ],
+  "optimizedSamplesMs": [
+    0.6,
+    0.607,
+    0.598,
+    0.627,
+    0.609
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:54.321Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 53 --output benchmarks/results/perf-candidate-053.json"
+}
