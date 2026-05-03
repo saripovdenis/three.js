@@ -1,0 +1,33 @@
+{
+  "id": 49,
+  "idText": "049",
+  "title": "SceneUtils.createMeshesFromInstancedMesh direct attribute copy",
+  "branch": "perf-sceneutils-instanced-to-meshes",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "attributeCopy",
+  "details": "180000 itemSize-16 attribute copies",
+  "baselineMs": 11.994,
+  "optimizedMs": 3.29,
+  "speedup": 3.645,
+  "winPercent": 72.565,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    11.984,
+    11.518,
+    11.994,
+    16.732,
+    14.434
+  ],
+  "optimizedSamplesMs": [
+    3.29,
+    4.183,
+    2.947,
+    3.094,
+    4.163
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:53.840Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 49 --output benchmarks/results/perf-candidate-049.json"
+}
