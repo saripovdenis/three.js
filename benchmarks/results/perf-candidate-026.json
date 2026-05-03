@@ -1,0 +1,33 @@
+{
+  "id": 26,
+  "idText": "026",
+  "title": "BatchedMesh index copy direct arrays",
+  "branch": "perf-batchedmesh-index-copy",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "indexCopy",
+  "details": "1500000 index copies",
+  "baselineMs": 1.167,
+  "optimizedMs": 0.368,
+  "speedup": 3.174,
+  "winPercent": 68.489,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.138,
+    1.21,
+    1.152,
+    1.228,
+    1.167
+  ],
+  "optimizedSamplesMs": [
+    0.354,
+    0.521,
+    0.368,
+    0.841,
+    0.198
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:39.047Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 26 --output benchmarks/results/perf-candidate-026.json"
+}
