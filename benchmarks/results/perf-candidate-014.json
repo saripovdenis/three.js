@@ -1,0 +1,33 @@
+{
+  "id": 14,
+  "idText": "014",
+  "title": "BufferGeometry.computeTangents direct vertex writes",
+  "branch": "perf-buffergeometry-computetangents-vertex-write",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "directWrites",
+  "details": "700000 vec3 writes",
+  "baselineMs": 1.364,
+  "optimizedMs": 1.389,
+  "speedup": 0.982,
+  "winPercent": -1.882,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    1.103,
+    1.134,
+    1.364,
+    1.385,
+    1.38
+  ],
+  "optimizedSamplesMs": [
+    2.396,
+    1.389,
+    1.309,
+    1.36,
+    1.418
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:37.778Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 14 --output benchmarks/results/perf-candidate-014.json"
+}
