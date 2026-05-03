@@ -1,0 +1,33 @@
+{
+  "id": 89,
+  "idText": "089",
+  "title": "GLTFExporter getMinMax direct regular-attribute path",
+  "branch": "perf-gltfexporter-getminmax",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "minMax",
+  "details": "800000 itemSize-3 accessor min/max scan",
+  "baselineMs": 2.37,
+  "optimizedMs": 2.689,
+  "speedup": 0.881,
+  "winPercent": -13.463,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    2.3,
+    2.404,
+    2.388,
+    2.37,
+    2.365
+  ],
+  "optimizedSamplesMs": [
+    2.689,
+    2.712,
+    2.692,
+    2.686,
+    2.687
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:58.659Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 89 --output benchmarks/results/perf-candidate-089.json"
+}
