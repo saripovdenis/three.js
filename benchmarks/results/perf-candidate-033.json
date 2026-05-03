@@ -1,0 +1,33 @@
+{
+  "id": 33,
+  "idText": "033",
+  "title": "Line.raycast direct index reads",
+  "branch": "perf-line-raycast-index",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "lineRaycast",
+  "details": "160000 indexed triangle reads",
+  "baselineMs": 0.565,
+  "optimizedMs": 0.627,
+  "speedup": 0.901,
+  "winPercent": -10.936,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.562,
+    0.565,
+    0.562,
+    0.597,
+    0.574
+  ],
+  "optimizedSamplesMs": [
+    0.627,
+    0.616,
+    0.643,
+    0.625,
+    0.653
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:39.812Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 33 --output benchmarks/results/perf-candidate-033.json"
+}
