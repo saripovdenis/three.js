@@ -1,0 +1,33 @@
+{
+  "id": 66,
+  "idText": "066",
+  "title": "TextureHelperGPU slice UVW direct arrays",
+  "branch": "perf-texturehelpergpu-slice-uvw",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "uvToUvw",
+  "details": "600000 index expansions, itemSize 3",
+  "baselineMs": 5.435,
+  "optimizedMs": 3.381,
+  "speedup": 1.608,
+  "winPercent": 37.795,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    5.153,
+    5.237,
+    5.435,
+    5.51,
+    5.644
+  ],
+  "optimizedSamplesMs": [
+    3.381,
+    3.433,
+    4.185,
+    3.007,
+    3.013
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:55.677Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 66 --output benchmarks/results/perf-candidate-066.json"
+}
