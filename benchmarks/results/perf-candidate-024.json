@@ -1,0 +1,33 @@
+{
+  "id": 24,
+  "idText": "024",
+  "title": "SkinnedMesh.normalizeSkinWeights direct skinWeight loop",
+  "branch": "perf-skinnedmesh-normalizeskinweights",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "skinWeightNormalize",
+  "details": "140000 vec3 items x 8 transform+normalize passes",
+  "baselineMs": 10.034,
+  "optimizedMs": 2.945,
+  "speedup": 3.407,
+  "winPercent": 70.65,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    10.18,
+    10.274,
+    10.031,
+    9.964,
+    10.034
+  ],
+  "optimizedSamplesMs": [
+    2.945,
+    2.939,
+    2.963,
+    2.986,
+    2.944
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:38.877Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 24 --output benchmarks/results/perf-candidate-024.json"
+}
