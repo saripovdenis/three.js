@@ -1,0 +1,33 @@
+{
+  "id": 91,
+  "idText": "091",
+  "title": "GLTFExporter normal-length check direct arrays",
+  "branch": "perf-gltfexporter-normal-check",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "normalCheck",
+  "details": "900000 vec3 direct reads",
+  "baselineMs": 0.991,
+  "optimizedMs": 0.864,
+  "speedup": 1.148,
+  "winPercent": 12.865,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.975,
+    0.982,
+    1.003,
+    0.992,
+    0.991
+  ],
+  "optimizedSamplesMs": [
+    0.893,
+    0.821,
+    0.831,
+    0.864,
+    0.866
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:58.865Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 91 --output benchmarks/results/perf-candidate-091.json"
+}
