@@ -1,0 +1,33 @@
+{
+  "id": 86,
+  "idText": "086",
+  "title": "USDZExporter buildMeshVertexIndices preallocated/direct path",
+  "branch": "perf-usdzexporter-indices",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "stringIndices",
+  "details": "160000 pre-sized vs push string token writes, components 1",
+  "baselineMs": 2.22,
+  "optimizedMs": 1.83,
+  "speedup": 1.213,
+  "winPercent": 17.57,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    2.254,
+    2.206,
+    3.529,
+    2.033,
+    2.22
+  ],
+  "optimizedSamplesMs": [
+    2.856,
+    1.823,
+    1.802,
+    1.83,
+    4.151
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:57.794Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 86 --output benchmarks/results/perf-candidate-086.json"
+}
