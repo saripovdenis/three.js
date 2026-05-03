@@ -1,0 +1,33 @@
+{
+  "id": 93,
+  "idText": "093",
+  "title": "GLTFExporter relative morph attribute direct arrays",
+  "branch": "perf-gltfexporter-relative-morphs",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "morphRelative",
+  "details": "120000 vertices x 8 morph targets",
+  "baselineMs": 6.969,
+  "optimizedMs": 5.4,
+  "speedup": 1.291,
+  "winPercent": 22.511,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    6.951,
+    7.036,
+    6.955,
+    6.969,
+    7.06
+  ],
+  "optimizedSamplesMs": [
+    5.404,
+    5.399,
+    5.4,
+    5.386,
+    5.422
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:59.134Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 93 --output benchmarks/results/perf-candidate-093.json"
+}
