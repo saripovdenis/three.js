@@ -1,0 +1,33 @@
+{
+  "id": 32,
+  "idText": "032",
+  "title": "Line.computeLineDistances direct position loop",
+  "branch": "perf-line-computelinedistances",
+  "files": "",
+  "idea": "",
+  "plannedBenchmark": "",
+  "type": "lineDistances",
+  "details": "900000 vec3 direct reads",
+  "baselineMs": 0.995,
+  "optimizedMs": 0.89,
+  "speedup": 1.118,
+  "winPercent": 10.545,
+  "checksumDelta": 0,
+  "baselineSamplesMs": [
+    0.992,
+    0.995,
+    0.99,
+    1.001,
+    1.003
+  ],
+  "optimizedSamplesMs": [
+    0.89,
+    0.89,
+    0.891,
+    0.884,
+    0.898
+  ],
+  "node": "v24.15.0",
+  "date": "2026-05-03T09:44:39.730Z",
+  "benchmarkCommand": "node benchmarks/perf-candidate-runner.mjs --candidate 32 --output benchmarks/results/perf-candidate-032.json"
+}
